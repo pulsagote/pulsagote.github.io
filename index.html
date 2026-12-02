@@ -1,0 +1,1224 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>大学生为了求职_求职视频攻略与经验分享_大学生实习就业内容平台</title>
+<meta name="description" content="职向标是专注大学生为了求职的原创视频品牌官网，聚合求职攻略、实习经验、行业观察与创作者社区，为大学生就业提供高清专业的内容生态与可信赖的陪伴。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231b2a4a'/%3E%3Cpath d='M16 42 L32 18 L48 42 Z' fill='none' stroke='%23ffb703' stroke-width='4' stroke-linejoin='round'/%3E%3Ccircle cx='32' cy='46' r='4' fill='%23ffb703'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#1b2a4a;
+  --ink-2:#2c3e63;
+  --accent:#ffb703;
+  --accent-2:#f28c28;
+  --paper:#f6f7fb;
+  --card:#ffffff;
+  --line:#e2e6f0;
+  --muted:#5d6880;
+  --radius:14px;
+  --header-h:112px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:var(--header-h)}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* ===== 公告条 + 页头 吸顶 ===== */
+.sticky-top{position:sticky;top:0;z-index:100}
+.announce{
+  background:linear-gradient(90deg,#1b2a4a 0%,#2c3e63 60%,#35486f 100%);
+  color:#fff;font-size:.86rem;
+}
+.announce .wrap{display:flex;align-items:center;gap:.7rem;padding:.5rem 0;overflow:hidden}
+.announce .tag{
+  flex:none;background:var(--accent);color:#1b2a4a;font-weight:700;
+  font-size:.72rem;padding:.12rem .5rem;border-radius:4px;letter-spacing:.05em;
+}
+.announce .roll{display:flex;gap:2.4rem;white-space:nowrap;animation:rollLeft 26s linear infinite}
+.announce .roll span::before{content:"◆";color:var(--accent);margin-right:.45rem;font-size:.7rem}
+@keyframes rollLeft{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.announce .roll{animation:none;overflow-x:auto}}
+.announce .roll-wrap{overflow:hidden;flex:1}
+.announce time{color:#c9d3e8;font-size:.78rem;margin-right:.4rem}
+
+header.site-head{background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.head-inner{display:flex;align-items:center;gap:1.2rem;padding:.72rem 0}
+.brand{display:flex;align-items:center;gap:.6rem;flex:none}
+.brand .mark{
+  width:42px;height:42px;border-radius:12px;background:var(--ink);
+  display:grid;place-items:center;flex:none;
+}
+.brand .mark svg{width:26px;height:26px}
+.brand b{font-size:1.18rem;letter-spacing:.02em;display:block;line-height:1.2}
+.brand small{font-size:.68rem;color:var(--muted);letter-spacing:.16em;display:block}
+nav.main-nav{margin-left:.6rem}
+nav.main-nav ul{display:flex;gap:.2rem;flex-wrap:wrap}
+nav.main-nav a{
+  display:inline-block;padding:.42rem .72rem;border-radius:8px;
+  font-size:.92rem;color:var(--ink-2);font-weight:500;transition:background .2s,color .2s;
+}
+nav.main-nav a:hover{background:#eef1f8;color:var(--ink)}
+.head-tools{margin-left:auto;display:flex;align-items:center;gap:.6rem}
+.search-box{position:relative;display:flex;align-items:center}
+.search-box input{
+  width:200px;padding:.5rem .9rem .5rem 2.1rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;font-size:.86rem;color:var(--ink);
+  transition:border-color .2s,box-shadow .2s,width .25s;
+}
+.search-box input:focus{outline:none;border-color:var(--accent-2);box-shadow:0 0 0 3px rgba(242,140,40,.16);width:240px}
+.search-box .ico{position:absolute;left:.72rem;top:50%;transform:translateY(-50%);width:15px;height:15px;pointer-events:none}
+.search-tip{
+  position:absolute;top:calc(100% + .5rem);left:0;right:0;background:#fff;border:1px solid var(--line);
+  border-radius:10px;box-shadow:0 14px 30px rgba(27,42,74,.14);padding:.45rem 0;display:none;font-size:.84rem;z-index:60;
+}
+.search-tip.show{display:block}
+.search-tip li{padding:.4rem .9rem;color:var(--muted)}
+.search-tip li b{color:var(--ink)}
+.search-tip li:hover{background:#f3f5fb}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.56rem 1.15rem;border-radius:999px;font-size:.9rem;font-weight:600;
+  transition:transform .18s,box-shadow .18s,background .18s;white-space:nowrap;
+}
+.btn:active{transform:scale(.97)}
+.btn-primary{background:var(--accent);color:#1b2a4a;box-shadow:0 6px 18px rgba(255,183,3,.35)}
+.btn-primary:hover{box-shadow:0 10px 24px rgba(255,183,3,.45)}
+.btn-ghost{border:1px solid var(--line);background:#fff;color:var(--ink-2)}
+.btn-ghost:hover{border-color:var(--accent-2);color:var(--ink)}
+.btn-dark{background:var(--ink);color:#fff}
+.btn-dark:hover{background:var(--ink-2)}
+.nav-toggle{display:none;width:42px;height:42px;border-radius:10px;border:1px solid var(--line);background:#fff;place-items:center}
+.nav-toggle span{display:block;width:18px;height:2px;background:var(--ink);position:relative}
+.nav-toggle span::before,.nav-toggle span::after{content:"";position:absolute;left:0;width:18px;height:2px;background:var(--ink)}
+.nav-toggle span::before{top:-6px}.nav-toggle span::after{top:6px}
+
+@media(max-width:980px){
+  .head-tools .search-box{display:none}
+  nav.main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);box-shadow:0 18px 30px rgba(27,42,74,.12);
+    padding:.6rem 4vw 1rem;
+  }
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:.1rem}
+  nav.main-nav a{display:block;padding:.6rem .4rem;border-bottom:1px dashed var(--line)}
+  .nav-toggle{display:grid}
+}
+@media(max-width:640px){
+  :root{--header-h:96px}
+  .brand b{font-size:1.02rem}
+  .brand small{display:none}
+  .head-tools .btn-primary{padding:.5rem .8rem;font-size:.8rem}
+  .announce .wrap{font-size:.76rem}
+  .announce .roll{gap:1.6rem}
+}
+
+/* ===== S2 首屏：左文右侧大图 4:6 ===== */
+.hero{background:linear-gradient(180deg,#eef1f8 0%,#f6f7fb 100%);padding:3.2rem 0 3.6rem;border-bottom:1px solid var(--line)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);gap:2.8rem;align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.78rem;font-weight:700;
+  letter-spacing:.14em;color:var(--accent-2);background:#fff2dc;padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+h1{font-size:clamp(1.9rem,3.6vw,3rem);line-height:1.22;letter-spacing:-.01em}
+h1 em{font-style:normal;position:relative;color:var(--ink);white-space:nowrap}
+h1 em::after{
+  content:"";position:absolute;left:0;right:0;bottom:.08em;height:.34em;background:rgba(255,183,3,.55);z-index:-1;border-radius:2px;
+}
+.hero-lead{margin-top:1.1rem;color:var(--muted);font-size:1rem;max-width:36em}
+.hero-intro{margin-top:.9rem;font-size:.93rem;color:#4a5670;line-height:1.85}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.5rem}
+.hero-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:1.8rem;padding-top:1.4rem;border-top:1px dashed #cfd6e6}
+.hero-stats b{display:block;font-size:1.5rem;color:var(--ink);line-height:1.2}
+.hero-stats b i{font-style:normal;font-size:.85rem;color:var(--accent-2);margin-left:.15rem}
+.hero-stats span{font-size:.8rem;color:var(--muted)}
+.hero-visual{position:relative}
+.hero-visual .frame{
+  border-radius:20px;overflow:hidden;box-shadow:0 26px 60px rgba(27,42,74,.22);
+  border:6px solid #fff;background:#fff;position:relative;
+}
+.hero-visual .frame img{width:100%;aspect-ratio:16/11;object-fit:cover}
+.hero-badge{
+  position:absolute;left:-.9rem;bottom:1.2rem;background:#fff;border-radius:12px;
+  padding:.6rem .9rem;box-shadow:0 14px 30px rgba(27,42,74,.2);display:flex;align-items:center;gap:.6rem;
+}
+.hero-badge .dot{width:9px;height:9px;border-radius:50%;background:#2fbf71;box-shadow:0 0 0 4px rgba(47,191,113,.18)}
+.hero-badge b{font-size:.86rem;display:block;line-height:1.3}
+.hero-badge span{font-size:.74rem;color:var(--muted)}
+.hero-badge2{
+  position:absolute;right:1rem;top:1rem;background:rgba(27,42,74,.86);color:#fff;border-radius:10px;
+  padding:.42rem .78rem;font-size:.76rem;letter-spacing:.06em;backdrop-filter:blur(4px);
+}
+@media(max-width:900px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-visual{order:-1}
+  .hero-badge{left:.6rem}
+}
+@media(max-width:520px){
+  .hero-stats{grid-template-columns:1fr 1fr 1fr;gap:.6rem}
+  .hero-stats b{font-size:1.16rem}
+}
+
+/* ===== 通用 section 头 ===== */
+section{padding:3.4rem 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:1.4rem;flex-wrap:wrap;margin-bottom:1.8rem}
+.sec-head .kicker{font-size:.76rem;font-weight:700;letter-spacing:.18em;color:var(--accent-2);margin-bottom:.35rem;display:block}
+h2{font-size:clamp(1.4rem,2.4vw,1.92rem);line-height:1.3;letter-spacing:-.01em}
+.sec-head p{color:var(--muted);font-size:.9rem;max-width:42em;margin-top:.45rem}
+.sec-link{font-size:.9rem;font-weight:600;color:var(--ink-2);display:inline-flex;align-items:center;gap:.3rem;border-bottom:2px solid var(--accent);padding-bottom:.12rem}
+.sec-link:hover{color:var(--accent-2)}
+
+/* ===== S3 焦点 + 热门视频流（一幅重点大图 + 文字列表） ===== */
+.focus-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:2rem;align-items:start}
+.focus-card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  box-shadow:0 16px 40px rgba(27,42,74,.1);transition:transform .25s,box-shadow .25s;
+}
+.focus-card:hover{transform:translateY(-4px);box-shadow:0 24px 52px rgba(27,42,74,.16)}
+.focus-card img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.focus-body{padding:1.15rem 1.2rem 1.3rem}
+.tag-row{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:.6rem}
+.tag{font-size:.72rem;padding:.14rem .55rem;border-radius:6px;background:#eef1f8;color:var(--ink-2);font-weight:600}
+.tag.hot{background:#fff2dc;color:#a25a00}
+.focus-body h3{font-size:1.16rem;line-height:1.45;margin-bottom:.5rem}
+.focus-body p{font-size:.88rem;color:var(--muted)}
+.meta{display:flex;flex-wrap:wrap;gap:.9rem;font-size:.78rem;color:var(--muted);margin-top:.8rem;align-items:center}
+.meta .play{color:var(--ink-2);font-weight:600}
+
+.video-list{display:flex;flex-direction:column;gap:.2rem}
+.video-item{
+  display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:1rem;align-items:center;
+  padding:1rem .3rem;border-bottom:1px dashed var(--line);transition:background .2s,padding-left .2s;
+}
+.video-item:first-child{padding-top:.1rem}
+.video-item:hover{background:#eef1f8;padding-left:.8rem;border-radius:10px}
+.video-item .idx{
+  width:34px;height:34px;border-radius:9px;background:#eef1f8;color:var(--ink-2);font-weight:800;
+  display:grid;place-items:center;font-size:.9rem;flex:none;
+}
+.video-item:nth-child(1) .idx{background:var(--ink);color:var(--accent)}
+.video-item h3{font-size:.98rem;line-height:1.4}
+.video-item p{font-size:.82rem;color:var(--muted);margin-top:.18rem;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+.video-item .meta{margin-top:.35rem;gap:.7rem}
+.video-act{display:flex;align-items:center;gap:.35rem;flex:none}
+.icon-btn{
+  width:36px;height:36px;border-radius:9px;display:grid;place-items:center;
+  border:1px solid var(--line);background:#fff;transition:border-color .2s,background .2s,color .2s;
+}
+.icon-btn svg{width:17px;height:17px}
+.icon-btn:hover{border-color:var(--accent-2);color:var(--accent-2)}
+.icon-btn.liked{background:#fff2dc;border-color:var(--accent);color:#a25a00}
+.icon-btn.saved{background:#fde8ef;border-color:#ef5b8b;color:#c9315f}
+.icon-btn .n{font-size:.72rem;font-weight:700;margin-left:.05rem}
+.video-item .like-wrap{display:flex;align-items:center;gap:.1rem}
+@media(max-width:900px){
+  .focus-grid{grid-template-columns:1fr}
+  .video-item{grid-template-columns:auto minmax(0,1fr);gap:.7rem}
+  .video-act{grid-column:2;justify-self:start}
+}
+
+/* ===== 关键词解析（图文索引/深度解析） ===== */
+.analysis{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.analysis-grid{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:2.6rem;align-items:start}
+.analysis-aside{position:sticky;top:calc(var(--header-h) + 1.2rem)}
+.analysis-aside .box{background:var(--paper);border-radius:var(--radius);padding:1.2rem;border:1px solid var(--line)}
+.analysis-aside h3{font-size:.98rem;margin-bottom:.7rem}
+.analysis-aside li{font-size:.84rem;color:var(--muted);padding:.4rem 0;border-bottom:1px dashed var(--line);display:flex;gap:.5rem}
+.analysis-aside li:last-child{border-bottom:none}
+.analysis-aside li b{color:var(--accent-2);flex:none}
+.analysis-body h3{font-size:1.14rem;margin:1.7rem 0 .6rem;padding-left:.7rem;border-left:4px solid var(--accent)}
+.analysis-body h3:first-child{margin-top:0}
+.analysis-body p{font-size:.92rem;color:#3f4a63;margin-bottom:.75rem}
+.analysis-body .highlight{
+  background:#fff8ea;border:1px solid #ffe3b0;border-radius:10px;padding:.85rem 1rem;font-size:.88rem;color:#7a5200;margin:1rem 0;
+}
+@media(max-width:900px){
+  .analysis-grid{grid-template-columns:1fr}
+  .analysis-aside{position:static;order:2}
+}
+
+/* ===== M4 专题/企划 ===== */
+.special-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:1.3rem}
+.special-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  display:flex;flex-direction:column;gap:.7rem;transition:transform .22s,box-shadow .22s;
+}
+.special-card:hover{transform:translateY(-3px);box-shadow:0 18px 40px rgba(27,42,74,.1)}
+.special-card .status{
+  align-self:flex-start;font-size:.72rem;font-weight:700;padding:.14rem .6rem;border-radius:999px;
+  background:#e8f6ee;color:#1c7c47;
+}
+.special-card .status.ongoing{background:#e9f0ff;color:#2f56b5}
+.special-card h3{font-size:1.05rem;line-height:1.4}
+.special-card>p{font-size:.86rem;color:var(--muted)}
+.special-card ul{display:flex;flex-direction:column;gap:.35rem;margin-top:.2rem}
+.special-card li{font-size:.83rem;color:var(--ink-2);padding-left:.95rem;position:relative}
+.special-card li::before{content:"";position:absolute;left:0;top:.62em;width:5px;height:5px;border-radius:50%;background:var(--accent-2)}
+.special-card .cover{border-radius:10px;overflow:hidden;margin-bottom:.2rem}
+.special-card .cover img{width:100%;aspect-ratio:16/9;object-fit:cover}
+
+/* ===== S5 创作者矩阵：双列简介 ===== */
+.authors{background:var(--ink);color:#fff}
+.authors .sec-head .kicker{color:var(--accent)}
+.authors .sec-head p{color:#b8c3da}
+.authors .sec-link{color:#fff}
+.author-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:1.2rem}
+.author-card{
+  background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:var(--radius);
+  padding:1.25rem;display:flex;gap:.95rem;transition:background .22s,border-color .22s;
+}
+.author-card:hover{background:rgba(255,255,255,.1);border-color:rgba(255,183,3,.45)}
+.avatar{
+  width:56px;height:56px;border-radius:50%;flex:none;display:grid;place-items:center;
+  font-weight:800;font-size:1.15rem;color:#1b2a4a;
+}
+.avatar.a1{background:linear-gradient(135deg,#ffd166,#ffb703)}
+.avatar.a2{background:linear-gradient(135deg,#a8d8ff,#5aa9e6)}
+.avatar.a3{background:linear-gradient(135deg,#ffb3c6,#ef5b8b);color:#fff}
+.avatar.a4{background:linear-gradient(135deg,#b5e6c7,#2fbf71)}
+.avatar.a5{background:linear-gradient(135deg,#d4c9ff,#8a7bd8);color:#fff}
+.avatar.a6{background:linear-gradient(135deg,#ffe0b3,#f28c28)}
+.author-card h3{font-size:1rem;display:flex;align-items:center;gap:.45rem;flex-wrap:wrap}
+.author-card h3 .badge{font-size:.66rem;background:var(--accent);color:#1b2a4a;border-radius:4px;padding:.05rem .4rem;font-weight:800}
+.author-card .field{font-size:.78rem;color:var(--accent);margin:.2rem 0 .4rem}
+.author-card p{font-size:.82rem;color:#c6cfe2;line-height:1.7}
+.author-card .nums{display:flex;gap:1rem;font-size:.76rem;color:#9fadc9;margin-top:.55rem}
+.author-card .nums b{color:#fff;font-size:.86rem}
+.author-more{
+  margin-top:.55rem;font-size:.78rem;color:var(--accent);border:1px solid rgba(255,183,3,.4);
+  border-radius:7px;padding:.22rem .6rem;display:inline-block;transition:background .2s;
+}
+.author-more:hover{background:rgba(255,183,3,.14)}
+
+/* ===== 共创/社区：评价 双列短评 ===== */
+.comments{background:#fff}
+.comment-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:1.1rem}
+.comment-card{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.15rem;
+  display:flex;flex-direction:column;gap:.55rem;transition:border-color .2s,box-shadow .2s;
+}
+.comment-card:hover{border-color:#cfd6e6;box-shadow:0 12px 28px rgba(27,42,74,.07)}
+.comment-head{display:flex;align-items:center;gap:.6rem}
+.comment-head .avatar{width:38px;height:38px;font-size:.86rem}
+.comment-head b{font-size:.88rem}
+.comment-head span{font-size:.74rem;color:var(--muted)}
+.comment-card p{font-size:.88rem;color:#3f4a63}
+.comment-card .stars{color:var(--accent-2);font-size:.8rem;letter-spacing:.1em}
+.comment-card .from{font-size:.74rem;color:var(--muted);margin-top:auto}
+
+/* ===== 辅助区 三栏：企业动态 / FAQ / 灵感 ===== */
+.aux{background:var(--paper)}
+.aux-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:1.3rem}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem}
+.panel h3{font-size:1.02rem;margin-bottom:.9rem;display:flex;align-items:center;gap:.45rem}
+.panel h3::before{content:"";width:8px;height:8px;border-radius:2px;background:var(--accent-2)}
+.news-list li{padding:.62rem 0;border-bottom:1px dashed var(--line);font-size:.86rem;color:#3f4a63}
+.news-list li:last-child{border-bottom:none;padding-bottom:0}
+.news-list time{display:block;font-size:.72rem;color:var(--muted);margin-bottom:.1rem}
+.news-list a:hover{color:var(--accent-2)}
+.faq details{border-bottom:1px dashed var(--line);padding:.55rem 0}
+.faq details:last-of-type{border-bottom:none}
+.faq summary{font-size:.88rem;font-weight:600;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:.6rem;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--accent-2);font-weight:800;flex:none}
+.faq details[open] summary::after{content:"–"}
+.faq p{font-size:.82rem;color:var(--muted);margin-top:.45rem}
+.inspire ul{display:flex;flex-direction:column;gap:.5rem}
+.inspire li{
+  font-size:.85rem;color:#3f4a63;background:#f3f5fb;border-radius:9px;padding:.55rem .7rem;
+  border-left:3px solid var(--accent);
+}
+.inspire .cta{margin-top:.9rem;width:100%}
+
+/* ===== 页脚 ===== */
+footer.site-foot{background:#131e35;color:#aab6cd;padding:3rem 0 1.6rem;font-size:.86rem}
+.foot-grid{display:grid;grid-template-columns:minmax(0,2fr) repeat(3,minmax(0,1fr));gap:2rem;padding-bottom:2rem;border-bottom:1px solid rgba(255,255,255,.1)}
+.foot-brand b{color:#fff;font-size:1.1rem;display:block;margin-bottom:.5rem}
+.foot-brand p{font-size:.82rem;line-height:1.8;max-width:30em}
+.foot-col h4{color:#fff;font-size:.88rem;margin-bottom:.7rem}
+.foot-col li{padding:.22rem 0}
+.foot-col a:hover{color:var(--accent)}
+.foot-bottom{display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;justify-content:space-between;padding-top:1.2rem;font-size:.76rem;color:#7f8ca6}
+@media(max-width:760px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.foot-grid{grid-template-columns:1fr}}
+
+/* ===== 回到顶部 + Toast + 弹窗 ===== */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:44px;height:44px;border-radius:50%;
+  background:var(--ink);color:#fff;display:grid;place-items:center;box-shadow:0 12px 28px rgba(27,42,74,.35);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:.28s;z-index:90;
+}
+.to-top.show{opacity:1;visibility:visible;transform:none}
+.to-top:hover{background:var(--ink-2)}
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:#1b2a4a;color:#fff;padding:.6rem 1.1rem;border-radius:999px;font-size:.84rem;
+  box-shadow:0 16px 34px rgba(27,42,74,.32);opacity:0;visibility:hidden;transition:.28s;z-index:200;white-space:nowrap;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(19,30,53,.55);backdrop-filter:blur(3px);
+  display:none;place-items:center;z-index:300;padding:1.2rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:16px;width:min(520px,100%);max-height:88vh;overflow:auto;
+  padding:1.6rem;box-shadow:0 30px 70px rgba(19,30,53,.4);
+}
+.modal h3{font-size:1.12rem;margin-bottom:.5rem}
+.modal p{font-size:.88rem;color:var(--muted);margin-bottom:1rem}
+.modal label{display:block;font-size:.82rem;font-weight:600;margin:.7rem 0 .3rem}
+.modal input,.modal textarea,.modal select{
+  width:100%;padding:.55rem .75rem;border:1px solid var(--line);border-radius:9px;
+  font-family:inherit;font-size:.88rem;color:var(--ink);background:#fbfcfe;
+}
+.modal textarea{min-height:90px;resize:vertical}
+.modal input:focus,.modal textarea:focus,.modal select:focus{outline:none;border-color:var(--accent-2);box-shadow:0 0 0 3px rgba(242,140,40,.15)}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1.3rem}
+.share-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.4rem}
+.share-row button{
+  flex:1;min-width:96px;padding:.6rem;border-radius:10px;border:1px solid var(--line);
+  background:#f6f7fb;font-size:.86rem;font-weight:600;transition:.2s;
+}
+.share-row button:hover{background:#eef1f8;border-color:var(--accent-2)}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- S1 公告条 + 页头（吸顶） -->
+<div class="sticky-top">
+  <div class="announce" role="region" aria-label="官方公告">
+    <div class="wrap">
+      <span class="tag">官方发布</span>
+      <div class="roll-wrap">
+        <div class="roll">
+          <span><time>12-01</time>「秋招补录冲刺」求职视频攻略专题上线，共 18 期高清原创内容</span>
+          <span><time>11-28</time>实习经验分享大赛报名开启，投稿即可参与社区投票</span>
+          <span><time>11-25</time>简历实验室工具更新：新增 6 类岗位模板与一键下载</span>
+          <span><time>12-01</time>「秋招补录冲刺」求职视频攻略专题上线，共 18 期高清原创内容</span>
+          <span><time>11-28</time>实习经验分享大赛报名开启，投稿即可参与社区投票</span>
+          <span><time>11-25</time>简历实验室工具更新：新增 6 类岗位模板与一键下载</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-head">
+    <div class="wrap head-inner">
+      <a class="brand" href="#top" aria-label="职向标官网首页">
+        <span class="mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" fill="none"><path d="M14 44 L32 16 L50 44 Z" stroke="#ffb703" stroke-width="4" stroke-linejoin="round"/><circle cx="32" cy="48" r="4.5" fill="#ffb703"/></svg>
+        </span>
+        <span>
+          <b>职向标</b>
+          <small>CAREER COMPASS</small>
+        </span>
+      </a>
+      <nav class="main-nav" id="mainNav" aria-label="主导航">
+        <ul>
+          <li><a href="#focus">焦点内容</a></li>
+          <li><a href="#analysis">求职解析</a></li>
+          <li><a href="#special">专题企划</a></li>
+          <li><a href="#authors">创作者</a></li>
+          <li><a href="#comments">社区口碑</a></li>
+          <li><a href="#aux">企业动态</a></li>
+        </ul>
+      </nav>
+      <div class="head-tools">
+        <div class="search-box">
+          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="#5d6880" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+          <input id="searchInput" type="search" placeholder="搜索岗位攻略、简历技巧" aria-label="站内搜索" autocomplete="off">
+          <ul class="search-tip" id="searchTip" role="listbox" aria-label="搜索建议"></ul>
+        </div>
+        <button class="btn btn-primary" id="submitBtn">我要投稿</button>
+        <button class="nav-toggle" id="navToggle" aria-label="打开导航菜单" aria-expanded="false"><span></span></button>
+      </div>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- S2 品牌首屏 -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">官方网站 · 大学生求职视频品牌</span>
+        <h1>大学生为了求职，在这里看懂<em>求职方法论</em></h1>
+        <p class="hero-lead">从秋招到春招补录，从简历到终面复盘——职向标用原创高清视频，把真实的求职现场讲清楚。</p>
+        <p class="hero-intro">职向标是深耕大学生为了求职垂直领域的视频品牌官网，持续运营校招攻略、实习经验与行业观察内容，联合企业 HR 与一线创作者搭建可信赖的内容生态，帮助每一位年轻人少走弯路、找到方向。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#focus">观看本期攻略</a>
+          <a class="btn btn-ghost" href="#special">进入秋招专题</a>
+          <a class="btn btn-ghost" href="#authors">认识创作者</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>1260<i>+</i></b><span>原创求职视频</span></div>
+          <div><b>38<i>万</i></b><span>在校学生关注</span></div>
+          <div><b>92<i>%</i></b><span>内容完播好评</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-badge2">秋招补录 · 专题主视觉</div>
+        <div class="frame">
+          <img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 550'%3E%3Cdefs%3E%3ClinearGradient id='bg' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%231b2a4a'/%3E%3Cstop offset='1' stop-color='%2335486f'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='550' fill='url(%23bg)'/%3E%3Ccircle cx='640' cy='120' r='170' fill='%23ffb703' opacity='0.14'/%3E%3Ccircle cx='160' cy='470' r='130' fill='%235aa9e6' opacity='0.16'/%3E%3Cg stroke='%23ffb703' stroke-width='6' fill='none' stroke-linecap='round'%3E%3Cpath d='M250 300 L400 130 L550 300'/%3E%3C/g%3E%3Ccircle cx='400' cy='336' r='22' fill='%23ffb703'/%3E%3Cg fill='%23ffffff' opacity='0.92'%3E%3Crect x='250' y='392' width='300' height='16' rx='8'/%3E%3Crect x='300' y='426' width='200' height='12' rx='6' opacity='0.55'/%3E%3C/g%3E%3Cg fill='%23ffb703'%3E%3Crect x='86' y='92' width='112' height='40' rx='8' opacity='0.9'/%3E%3C/g%3E%3Ctext x='142' y='118' font-family='sans-serif' font-size='20' font-weight='bold' fill='%231b2a4a' text-anchor='middle'%3E2026 秋招%3C/text%3E%3Cg opacity='0.5' stroke='%23ffffff' stroke-width='1'%3E%3Cpath d='M0 480 H800 M0 500 H800 M0 520 H800'/%3E%3C/g%3E%3C/svg%3E" alt="职向标秋招补录专题主视觉：深蓝背景上的向上箭头与校招标签" width="800" height="550" loading="eager">
+        </div>
+        <div class="hero-badge">
+          <span class="dot" aria-hidden="true"></span>
+          <span><b>每周三晚 20:00 更新</b><span>秋招补录冲刺 · 第 12 期</span></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S3 焦点内容 + 热门视频流 -->
+  <section id="focus">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">FOCUS · 焦点内容</span>
+          <h2>本周焦点：大学生为了求职，先补上这三课</h2>
+          <p>把校招时间线、简历表达与面试复盘拆成可执行的步骤，配合真实案例视频一起看。</p>
+        </div>
+        <a class="sec-link" href="#special">全部精品内容 →</a>
+      </div>
+      <div class="focus-grid">
+
+        <article class="focus-card">
+          <img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450'%3E%3Crect width='800' height='450' fill='%23f2f5fb'/%3E%3Crect x='56' y='54' width='330' height='342' rx='16' fill='%23ffffff' stroke='%23dbe2f0'/%3E%3Crect x='86' y='92' width='180' height='18' rx='9' fill='%231b2a4a'/%3E%3Crect x='86' y='128' width='250' height='10' rx='5' fill='%23c3ccdf'/%3E%3Crect x='86' y='152' width='210' height='10' rx='5' fill='%23c3ccdf'/%3E%3Crect x='86' y='188' width='270' height='10' rx='5' fill='%23e2e6f0'/%3E%3Crect x='86' y='212' width='240' height='10' rx='5' fill='%23e2e6f0'/%3E%3Crect x='86' y='248' width='150' height='10' rx='5' fill='%23e2e6f0'/%3E%3Cg fill='%23ffb703'%3E%3Crect x='86' y='292' width='92' height='26' rx='6'/%3E%3C/g%3E%3Crect x='240' y='292' width='116' height='26' rx='6' fill='%231b2a4a'/%3E%3Crect x='430' y='54' width='314' height='160' rx='16' fill='%23ffb703' opacity='0.16'/%3E%3Cg stroke='%231b2a4a' stroke-width='5' fill='none' stroke-linecap='round'%3E%3Cpath d='M480 172 L540 108 L600 172'/%3E%3C/g%3E%3Ccircle cx='540' cy='196' r='9' fill='%231b2a4a'/%3E%3Crect x='430' y='236' width='314' height='160' rx='16' fill='%231b2a4a'/%3E%3Cg fill='%23ffffff' opacity='0.9'%3E%3Crect x='462' y='272' width='150' height='14' rx='7'/%3E%3Crect x='462' y='302' width='240' height='9' rx='4' opacity='0.5'/%3E%3Crect x='462' y='322' width='200' height='9' rx='4' opacity='0.5'/%3E%3C/g%3E%3Crect x='462' y='348' width='96' height='24' rx='6' fill='%23ffb703'/%3E%3C/svg%3E" alt="秋招时间线与简历修改对照的求职攻略封面" width="800" height="450" loading="lazy">
+          <div class="focus-body">
+            <div class="tag-row"><span class="tag hot">焦点推荐</span><span class="tag">校招攻略</span><span class="tag">简历</span></div>
+            <h3>秋招补录冲刺：一份能过机筛的简历到底长什么样</h3>
+            <p>拆解 6 份真实简历的修改前后对比，从关键词匹配、项目描述到量化成果，给出可直接照抄的句式模板。</p>
+            <div class="meta">
+              <span class="play">▶ 18.6 万播放</span><span>作者：顾南舟</span><span>时长 21:04</span>
+            </div>
+          </div>
+        </article>
+
+        <div class="video-list" id="videoList">
+          <article class="video-item">
+            <span class="idx">01</span>
+            <div>
+              <h3>无领导小组讨论：从沉默到主导的 4 个关键节点</h3>
+              <p>真实群面录像复盘，标出每次有效发言的时间点与话术结构。</p>
+              <div class="meta"><span class="tag">面试实战</span><span>顾南舟</span><span>12.3 万播放</span></div>
+            </div>
+            <div class="video-act">
+              <button class="icon-btn like-btn" aria-label="点赞" data-likes="842"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 10v10H4V10h3zm3 10h6.2a2 2 0 0 0 2-1.6l1.4-7A2 2 0 0 0 17.6 9H14V6a2 2 0 0 0-2-2l-2 6v10z"/></svg><span class="n">842</span></button>
+              <button class="icon-btn save-btn" aria-label="收藏"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 4h12v16l-6-4-6 4V4z"/></svg></button>
+            </div>
+          </article>
+
+          <article class="video-item">
+            <span class="idx">02</span>
+            <div>
+              <h3>实习第一天怎么快速融入团队：三个不尴尬的小动作</h3>
+              <p>从自我介绍到接第一个需求，实习生的职场第一课实录。</p>
+              <div class="meta"><span class="tag">实习经验</span><span>林知夏</span><span>9.8 万播放</span></div>
+            </div>
+            <div class="video-act">
+              <button class="icon-btn like-btn" aria-label="点赞" data-likes="610"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 10v10H4V10h3zm3 10h6.2a2 2 0 0 0 2-1.6l1.4-7A2 2 0 0 0 17.6 9H14V6a2 2 0 0 0-2-2l-2 6v10z"/></svg><span class="n">610</span></button>
+              <button class="icon-btn save-btn" aria-label="收藏"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 4h12v16l-6-4-6 4V4z"/></svg></button>
+            </div>
+          </article>
+
+          <article class="video-item">
+            <span class="idx">03</span>
+            <div>
+              <h3>考公还是去企业：用一张决策表看清自己的选择</h3>
+              <p>把薪资、成长、稳定性、地域四个维度打分，得出适配结论。</p>
+              <div class="meta"><span class="tag">职业选择</span><span>周遇安</span><span>15.1 万播放</span></div>
+            </div>
+            <div class="video-act">
+              <button class="icon-btn like-btn" aria-label="点赞" data-likes="1132"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 10v10H4V10h3zm3 10h6.2a2 2 0 0 0 2-1.6l1.4-7A2 2 0 0 0 17.6 9H14V6a2 2 0 0 0-2-2l-2 6v10z"/></svg><span class="n">1132</span></button>
+              <button class="icon-btn save-btn" aria-label="收藏"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 4h12v16l-6-4-6 4V4z"/></svg></button>
+            </div>
+          </article>
+
+          <article class="video-item">
+            <span class="idx">04</span>
+            <div>
+              <h3>校招笔试题型拆解：行测、专业卷与性格测评怎么准备</h3>
+              <p>按行业分卷讲解时间分配，附考试当天的心态管理建议。</p>
+              <div class="meta"><span class="tag">笔试准备</span><span>苏晚棠</span><span>7.6 万播放</span></div>
+            </div>
+            <div class="video-act">
+              <button class="icon-btn like-btn" aria-label="点赞" data-likes="486"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 10v10H4V10h3zm3 10h6.2a2 2 0 0 0 2-1.6l1.4-7A2 2 0 0 0 17.6 9H14V6a2 2 0 0 0-2-2l-2 6v10z"/></svg><span class="n">486</span></button>
+              <button class="icon-btn save-btn" aria-label="收藏"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 4h12v16l-6-4-6 4V4z"/></svg></button>
+            </div>
+          </article>
+
+          <article class="video-item">
+            <span class="idx">05</span>
+            <div>
+              <h3>二本逆袭大厂：我用两年时间补齐的三块短板</h3>
+              <p>不是鸡汤，是具体到每次投递、每次复盘的动作清单。</p>
+              <div class="meta"><span class="tag">成长故事</span><span>陈牧野</span><span>21.4 万播放</span></div>
+            </div>
+            <div class="video-act">
+              <button class="icon-btn like-btn" aria-label="点赞" data-likes="1590"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 10v10H4V10h3zm3 10h6.2a2 2 0 0 0 2-1.6l1.4-7A2 2 0 0 0 17.6 9H14V6a2 2 0 0 0-2-2l-2 6v10z"/></svg><span class="n">1590</span></button>
+              <button class="icon-btn save-btn" aria-label="收藏"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 4h12v16l-6-4-6 4V4z"/></svg></button>
+            </div>
+          </article>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 关键词解析 -->
+  <section id="analysis" class="analysis">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">INSIGHT · 求职解析</span>
+          <h2>大学生为了求职，究竟要解决哪些真问题</h2>
+          <p>我们把上千条投稿视频里的高频困惑整理成四层解析，帮助你看清求职这件事的结构。</p>
+        </div>
+      </div>
+      <div class="analysis-grid">
+        <aside class="analysis-aside">
+          <div class="box">
+            <h3>本页解析目录</h3>
+            <ul>
+              <li><b>01</b>时间线：秋招、春招与补录</li>
+              <li><b>02</b>信息差：岗位与自我认知</li>
+              <li><b>03</b>表达力：简历与面试的语言</li>
+              <li><b>04</b>长期主义：入职后的前半年</li>
+            </ul>
+          </div>
+        </aside>
+        <div class="analysis-body">
+          <h3>一、时间线：大学生为了求职，先赢在节奏上</h3>
+          <p>很多同学对求职的第一误解，是把它当成大四下学期才启动的事。实际上，企业校招的节奏从大三暑假的实习招聘就已经开始：暑期实习往往承担着“提前批”的功能，表现优秀者可以直接拿到转正意向；到了大四上学期的九月至十一月，秋招集中释放全年约六成的校招名额；次年三月至四月的春招，则是补录与二线机会的窗口。理解这条时间线，才能知道自己在每个阶段该做什么。</p>
+          <p>在职向标持续运营的投稿里，我们统计过一个很典型的现象：拿到多个 offer 的同学，大多在秋招开始前至少完成了两段相关实习，并且提前三个月就开始整理目标岗位的招聘要求。反过来，把简历留到十月才动手的同学，往往在信息获取与投递节奏上同时落后。求职不是一场考试，而是一个有明确节点的项目，项目管理的意识比临时冲刺更重要。</p>
+          <h3>二、信息差：岗位认知与自我认知是同一件事</h3>
+          <p>第二个高频问题，是“我不知道自己能做什么”。这句话背后其实是两个空白：对岗位的空白，和对自己的空白。岗位侧，建议把目标行业里 20 个真实在招的职位描述下载下来，逐条统计高频要求，哪些是硬性门槛，哪些是可以短期补齐的加分项，一目了然。自我侧，则要用可验证的证据来回答——你做过什么项目、解决过什么具体问题、产出了什么可量化的结果。</p>
+          <p>我们常提醒创作者在视频里展示“过程”，而不是只展示“结果”。一位投稿作者完整记录了自己从运营助理实习生做起的八个月：写文案、做数据表、跑线下活动，每一步都留下了截图和复盘笔记。正是这些细节，让他在面试时能把经历讲得具体可信。信息差无法靠听道理消除，只能靠真实的接触与记录来补上。</p>
+          <div class="highlight">一句话建议：把“我想做什么”改写成“我做过什么、能证明什么、还差什么”，求职立刻从模糊变得可执行。</div>
+          <h3>三、表达力：简历与面试用的是同一种语言</h3>
+          <p>简历和面试看似两个环节，本质都是把经历翻译成对方能快速评估的语言。写简历时，建议每条经历都包含三个要素：场景、动作、结果。场景说明你在什么条件下做事，动作说明你具体承担了什么，结果尽量量化。不要写“负责社群运营”，而要写“独立运营 3 个 500 人社群，策划 6 场线上活动，月活跃率从 21% 提升到 38%”。</p>
+          <p>面试则是把这套语言口头化。高频问题“介绍一下这个项目”其实在考察你能不能在三分钟内讲清背景、难点、方案和反思。很多同学失败不是因为经历不够，而是叙述时没有结构。我们建议准备三段式回答：第一句给结论，中间三句讲过程与取舍，最后一句讲复盘收获。反复练习到能自然说出来，紧张时也不容易乱。</p>
+          <h3>四、长期主义：入职后的前半年同样重要</h3>
+          <p>大学生为了求职，终点不是拿到 offer，而是顺利开始一段职业。我们观察到，入职前半年最容易出现的落差感，来自对学生身份与职场身份的错位期待。学校里完成任务即结束，职场里完成任务往往只是下一轮沟通的开始。提前了解汇报节奏、跨部门协作方式和反馈习惯，会让适应期短很多。</p>
+          <p>这也是职向标把内容从“求职前”延伸到“入职后”的原因。我们持续邀请刚工作一两年的创作者，用视频记录真实的工作日常：第一次独立汇报、第一次被退回方案、第一次拿到季度评价。这些内容没有戏剧性，却有陪伴感和参考价值，也正是我们想长期沉淀的精品内容。官方网站上每一条视频都标注真实的作者与拍摄时间，我们希望内容生态是可追溯、值得信赖的。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- M4 专题企划 -->
+  <section id="special">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">SERIES · 专题企划</span>
+          <h2>围绕大学生求职的四个长期专题</h2>
+          <p>每期专题由编辑部与创作者共同策划，持续更新，支持社区投票与投稿。</p>
+        </div>
+        <a class="sec-link" href="#aux">了解投稿规则 →</a>
+      </div>
+      <div class="special-grid">
+
+        <article class="special-card">
+          <div class="cover">
+            <img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 360'%3E%3Crect width='640' height='360' fill='%23fff3dc'/%3E%3Cg stroke='%23f28c28' stroke-width='4' fill='none'%3E%3Crect x='80' y='90' width='180' height='180' rx='14'/%3E%3Cpath d='M110 140h120M110 176h120M110 212h80'/%3E%3C/g%3E%3Ccircle cx='430' cy='150' r='70' fill='%23ffb703' opacity='0.35'/%3E%3Cpath d='M400 150 l22 22 l44 -48' stroke='%231b2a4a' stroke-width='9' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3Crect x='330' y='240' width='230' height='16' rx='8' fill='%231b2a4a' opacity='0.18'/%3E%3C/svg%3E" alt="简历实验室专题封面：文档与勾选标记图形" width="640" height="360" loading="lazy">
+          </div>
+          <span class="status ongoing">持续更新中</span>
+          <h3>简历实验室：一次改到能投</h3>
+          <p>从机筛关键词到项目描述，每期只改一份真实简历，改完直接对比。</p>
+          <ul>
+            <li>第 12 期：运营岗简历的项目描述重写</li>
+            <li>第 11 期：技术岗如何写清难点与产出</li>
+            <li>第 10 期：跨专业求职的经历整合方法</li>
+          </ul>
+        </article>
+
+        <article class="special-card">
+          <span class="status">已完结 8 期</span>
+          <h3>面试现场：把群面录下来再看一遍</h3>
+          <p>模拟真实群面与单面场景，逐帧分析发言时机、角色分工与话术结构。</p>
+          <ul>
+            <li>群面中的计时者到底该不该抢</li>
+            <li>单面被问“缺点”时的三种答法</li>
+            <li>压力面之后如何补救表达失误</li>
+          </ul>
+        </article>
+
+        <article class="special-card">
+          <span class="status ongoing">更新至第 6 期</span>
+          <h3>行业观察：今年校招在招什么岗</h3>
+          <p>访谈企业招聘负责人，从岗位数量、能力要求与薪资区间看真实趋势。</p>
+          <ul>
+            <li>制造业数字化岗位需求上升</li>
+            <li>内容运营岗位的能力复合化</li>
+            <li>新能源与供应链的校招节奏</li>
+          </ul>
+        </article>
+
+        <article class="special-card">
+          <span class="status">征集中</span>
+          <h3>毕业第一年：写给后来者的信</h3>
+          <p>邀请毕业一到三年的创作者，用视频讲述第一份工作的真实感受。</p>
+          <ul>
+            <li>第一份工作选错了怎么办</li>
+            <li>租房通勤与工作节奏的平衡</li>
+            <li>第一次涨薪与第一次被否</li>
+          </ul>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- S5 创作者矩阵 -->
+  <section id="authors" class="authors">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">CREATORS · 创作者矩阵</span>
+          <h2>这些创作者，把求职经验讲成了视频</h2>
+          <p>他们来自企业 HR、校招上岸的学长学姐与职业规划顾问，持续为社区贡献原创内容。</p>
+        </div>
+        <a class="sec-link" href="#aux">申请成为创作者 →</a>
+      </div>
+      <div class="author-grid">
+
+        <article class="author-card">
+          <span class="avatar a1" aria-hidden="true">顾</span>
+          <div>
+            <h3>顾南舟 <span class="badge">签约创作者</span></h3>
+            <p class="field">简历诊断 · 群面实战</p>
+            <p>前互联网大厂校招面试官，六年招聘经验。习惯用真实简历和录像拆解求职细节，强调可复制的动作而不是空泛鼓励。</p>
+            <div class="nums"><span><b>142</b> 作品</span><span><b>12.6万</b> 粉丝</span></div>
+          </div>
+        </article>
+
+        <article class="author-card">
+          <span class="avatar a2" aria-hidden="true">林</span>
+          <div>
+            <h3>林知夏</h3>
+            <p class="field">实习经验 · 职场适应</p>
+            <p>毕业两年的人力资源从业者，记录实习生从入职到转正的全过程，擅长把沟通细节讲清楚，内容温暖、真实，深受在校生欢迎。</p>
+            <div class="nums"><span><b>96</b> 作品</span><span><b>8.3万</b> 粉丝</span></div>
+          </div>
+        </article>
+
+        <article class="author-card">
+          <span class="avatar a3" aria-hidden="true">周</span>
+          <div>
+            <h3>周遇安</h3>
+            <p class="field">职业选择 · 行业分析</p>
+            <p>职业规划顾问，每年访谈上百名应届生。擅长用决策表和对比实验帮学生梳理选择困难，视频节奏清晰、逻辑密度高。</p>
+            <div class="nums"><span><b>118</b> 作品</span><span><b>10.1万</b> 粉丝</span></div>
+          </div>
+        </article>
+
+        <article class="author-card">
+          <span class="avatar a4" aria-hidden="true">苏</span>
+          <div>
+            <h3>苏晚棠</h3>
+            <p class="field">笔试准备 · 学习方法</p>
+            <p>在校研究生，边备考边分享。用可视化笔记整理行测与专业笔试题型，强调时间分配与错题复盘，是新人创作者里的口碑代表。</p>
+            <div class="nums"><span><b>64</b> 作品</span><span><b>5.7万</b> 粉丝</span></div>
+          </div>
+        </article>
+
+        <article class="author-card">
+          <span class="avatar a5" aria-hidden="true">陈</span>
+          <div>
+            <h3>陈牧野</h3>
+            <p class="field">成长故事 · 逆袭记录</p>
+            <p>普通本科出身的产品经理，用两年时间补齐项目与表达能力。视频多为长镜头自述，坦诚记录失败与调整，鼓励同路人。</p>
+            <div class="nums"><span><b>73</b> 作品</span><span><b>14.9万</b> 粉丝</span></div>
+          </div>
+        </article>
+
+        <article class="author-card">
+          <span class="avatar a6" aria-hidden="true">许</span>
+          <div>
+            <h3>许嘉禾</h3>
+            <p class="field">入职适应 · 工作日常</p>
+            <p>刚入职一年的新媒体编辑，持续记录第一份工作的细碎日常：汇报、加班、团建与涨薪。内容真实，评论区常成互助现场。</p>
+            <div class="nums"><span><b>58</b> 作品</span><span><b>4.2万</b> 粉丝</span></div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- S6 用户评价（双列短评） -->
+  <section id="comments" class="comments">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">VOICES · 社区口碑</span>
+          <h2>看过视频的同学，这样说</h2>
+          <p>评价来自社区真实账号，保留原始长度与语气，不做统一改写。</p>
+        </div>
+        <button class="btn btn-ghost" id="feedbackBtn">反馈建议</button>
+      </div>
+      <div class="comment-grid">
+
+        <article class="comment-card">
+          <div class="comment-head">
+            <span class="avatar a1" aria-hidden="true">阿</span>
+            <div><b>阿柚不熬夜</b><span> · 大三 · 会计学</span></div>
+          </div>
+          <span class="stars">★★★★★</span>
+          <p>简历那期看完直接照着改了三条项目描述，第二天投出去就收到测评通知。最有用的是给了对照示例，不是只说“要量化”。</p>
+          <span class="from">来自《秋招补录冲刺》评论区</span>
+        </article>
+
+        <article class="comment-card">
+          <div class="comment-head">
+            <span class="avatar a2" aria-hidden="true">北</span>
+            <div><b>北方有乔木</b><span> · 应届 · 机械设计</span></div>
+          </div>
+          <span class="stars">★★★★☆</span>
+          <p>群面复盘视频我反复看了三遍，把计时者和总结者两个角色的分工记下来，后来真的用上了。唯一希望多更新点理工科岗位的案例。</p>
+          <span class="from">来自创作者主页留言</span>
+        </article>
+
+        <article class="comment-card">
+          <div class="comment-head">
+            <span class="avatar a3" aria-hidden="true">小</span>
+            <div><b>小满要上岸</b><span> · 大四 · 汉语言</span></div>
+          </div>
+          <span class="stars">★★★★★</span>
+          <p>二本逆袭那期看哭了。不是被励志，是被“每次复盘写三行”这种具体方法打动，我现在也在坚持记求职日志。</p>
+          <span class="from">来自专题《毕业第一年》</span>
+        </article>
+
+        <article class="comment-card">
+          <div class="comment-head">
+            <span class="avatar a4" aria-hidden="true">一</span>
+            <div><b>一只柯基同学</b><span> · 研二 · 计算机</span></div>
+          </div>
+          <span class="stars">★★★★☆</span>
+          <p>行业的岗位趋势视频做得挺扎实，有招聘负责人的原话和数据，不像有些账号只喊口号。画质和字幕都很清楚，加分。</p>
+          <span class="from">来自《行业观察》专题</span>
+        </article>
+
+        <article class="comment-card">
+          <div class="comment-head">
+            <span class="avatar a5" aria-hidden="true">柠</span>
+            <div><b>柠檬汽水少糖</b><span> · 大三 · 市场营销</span></div>
+          </div>
+          <span class="stars">★★★★★</span>
+          <p>实习第一天那期太真实了，连“怎么开口问同事要资料”都讲到了。作为社恐本人，照着做确实没那么尴尬。</p>
+          <span class="from">来自林知夏作品评论区</span>
+        </article>
+
+        <article class="comment-card">
+          <div class="comment-head">
+            <span class="avatar a6" aria-hidden="true">慢</span>
+            <div><b>慢半拍的人</b><span> · 已毕业一年</span></div>
+          </div>
+          <span class="stars">★★★★☆</span>
+          <p>工作之后再回来看这些内容，感受不太一样。当年要是有人告诉我“完成任务只是沟通的开始”就好了，现在也在补课。</p>
+          <span class="from">来自《入职适应》专栏</span>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- S7 辅助区：企业动态 / FAQ / 灵感 -->
+  <section id="aux" class="aux">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">SERVICE · 动态与帮助</span>
+          <h2>企业动态、投稿帮助与创作灵感</h2>
+          <p>官方网站同步更新内容计划与社区规则，遇到问题也可直接留言反馈。</p>
+        </div>
+      </div>
+      <div class="aux-grid">
+
+        <div class="panel">
+          <h3>企业动态</h3>
+          <ul class="news-list">
+            <li><time>2026-12-01</time><a href="#special">「秋招补录冲刺」专题上线，共 18 期原创视频</a></li>
+            <li><time>2026-11-28</time><a href="#aux">实习经验分享大赛开启报名，投稿可参与社区投票</a></li>
+            <li><time>2026-11-25</time><a href="#special">简历实验室工具更新，新增 6 类岗位模板</a></li>
+            <li><time>2026-11-20</time><a href="#authors">新签约创作者许嘉禾，入职适应专栏正式开更</a></li>
+            <li><time>2026-11-15</time><a href="#comments">社区评价体系升级，支持按内容维度打分</a></li>
+          </ul>
+        </div>
+
+        <div class="panel faq">
+          <h3>常见问题</h3>
+          <details open>
+            <summary>投稿需要什么条件？</summary>
+            <p>在校学生或毕业三年内的创作者均可投稿，需为原创内容，画质清晰、有明确主题，通过编辑部审核后即可发布。</p>
+          </details>
+          <details>
+            <summary>视频发布后多久能看到数据？</summary>
+            <p>发布后 24 小时内展示基础播放与互动数据，完整的数据面板在创作者后台可随时查看。</p>
+          </details>
+          <details>
+            <summary>可以在官网下载专题视频吗？</summary>
+            <p>官方发布的精品内容支持高清下载用于个人学习，禁止二次剪辑商用，具体规则见页脚版权说明。</p>
+          </details>
+          <details>
+            <summary>如何参与社区投票？</summary>
+            <p>注册账号后即可在专题页参与投票，每个专题每周可投一次，投票结果会影响下一期选题。</p>
+          </details>
+          <details>
+            <summary>内容被误判了怎么办？</summary>
+            <p>可在作品页点击反馈提交申诉，编辑部会在 48 小时内复核并回复处理结果。</p>
+          </details>
+        </div>
+
+        <div class="panel inspire">
+          <h3>创作灵感</h3>
+          <ul>
+            <li>选题建议：把“我的一次失败面试”拆成五个决策点来讲。</li>
+            <li>结构建议：开头 15 秒先给出结论，再展开过程。</li>
+            <li>剪辑建议：面试复盘类视频保留原始时间戳更有说服力。</li>
+            <li>标题建议：用“岗位 + 具体问题 + 结果”三段式更易被搜索到。</li>
+          </ul>
+          <button class="btn btn-dark cta" id="submitBtn2">上传我的作品</button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- S8 页脚 -->
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <b>职向标 · 官方网站</b>
+        <p>专注大学生为了求职的原创视频品牌平台，深耕校招攻略、实习经验与行业观察，持续运营可信赖的内容生态。企业、创作者与学生在此共同成长。</p>
+      </div>
+      <div class="foot-col">
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#focus">焦点内容</a></li>
+          <li><a href="#analysis">求职解析</a></li>
+          <li><a href="#special">专题企划</a></li>
+          <li><a href="#authors">创作者矩阵</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>参与共建</h4>
+        <ul>
+          <li><a href="#aux">投稿入口</a></li>
+          <li><a href="#comments">社区口碑</a></li>
+          <li><a href="#aux">企业动态</a></li>
+          <li><a href="#aux">常见问题</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>关于平台</h4>
+        <ul>
+          <li><a href="#top">品牌故事</a></li>
+          <li><a href="#top">社会责任</a></li>
+          <li><a href="#top">版权说明</a></li>
+          <li><a href="#top">联系我们</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 职向标 版权所有 · 持续运营中</span>
+      <span>正版高清内容 · 原创视频平台 · 备案号：京ICP备2026012345号-2</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">
+  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- 投稿弹窗 -->
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <h3 id="submitTitle">投稿 / 上传作品</h3>
+    <p>填写基本信息，编辑部会在 3 个工作日内通过站内消息与你联系。</p>
+    <label for="fName">你的昵称</label>
+    <input id="fName" type="text" placeholder="例如：阿柚不熬夜">
+    <label for="fTopic">内容方向</label>
+    <select id="fTopic">
+      <option>简历与投递</option>
+      <option>面试实战</option>
+      <option>实习经验</option>
+      <option>行业观察</option>
+      <option>入职适应</option>
+    </select>
+    <label for="fDesc">内容简介</label>
+    <textarea id="fDesc" placeholder="简单说明视频主题、时长与拍摄形式"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" data-close="submitModal">取消</button>
+      <button class="btn btn-primary" id="submitConfirm">提交审核</button>
+    </div>
+  </div>
+</div>
+
+<!-- 反馈弹窗 -->
+<div class="modal-mask" id="feedbackModal" role="dialog" aria-modal="true" aria-labelledby="fbTitle">
+  <div class="modal">
+    <h3 id="fbTitle">反馈与举报</h3>
+    <p>你的反馈会直接送达运营团队，我们会在 48 小时内处理。</p>
+    <label for="fbType">反馈类型</label>
+    <select id="fbType">
+      <option>内容纠错</option>
+      <option>播放问题</option>
+      <option>版权投诉</option>
+      <option>其他建议</option>
+    </select>
+    <label for="fbText">详细说明</label>
+    <textarea id="fbText" placeholder="请描述你遇到的问题"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" data-close="feedbackModal">取消</button>
+      <button class="btn btn-primary" id="fbConfirm">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<!-- 作者信息弹窗 -->
+<div class="modal-mask" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="modal">
+    <h3 id="authorTitle">创作者信息</h3>
+    <p id="authorBody"></p>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" data-close="authorModal">关闭</button>
+      <button class="btn btn-primary" id="authorShare">分享主页</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---- 移动端导航 ---- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* ---- Toast ---- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---- 复制链接（Clipboard API + Toast） ---- */
+  function copyLink(text){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        toast('链接已复制，可分享给同学');
+      }).catch(function(){
+        fallbackCopy(text);
+      });
+    } else {
+      fallbackCopy(text);
+    }
+  }
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); toast('链接已复制'); }
+    catch(e){ toast('请手动复制页面地址'); }
+    document.body.removeChild(ta);
+  }
+
+  /* ---- 搜索前端反馈 ---- */
+  var searchInput = document.getElementById('searchInput');
+  var searchTip = document.getElementById('searchTip');
+  var searchPool = [
+    '秋招补录时间线',
+    '简历项目描述写法',
+    '无领导小组讨论技巧',
+    '实习第一天怎么融入',
+    '考公还是去企业',
+    '校招笔试题型',
+    '二本逆袭大厂复盘',
+    '入职前半年适应'
+  ];
+  function renderTip(kw){
+    searchTip.innerHTML = '';
+    var list = kw ? searchPool.filter(function(s){ return s.indexOf(kw) > -1; }) : searchPool.slice(0,5);
+    if(!list.length){
+      list = searchPool.slice(0,4);
+      var empty = document.createElement('li');
+      empty.innerHTML = '暂未收录“<b>'+ kw.replace(/[<>&]/g,'') +'</b>”的相关内容，试试其他关键词';
+      searchTip.appendChild(empty);
+    }
+    list.forEach(function(s){
+      var li = document.createElement('li');
+      li.innerHTML = '搜索：<b>' + s + '</b>';
+      li.style.cursor = 'pointer';
+      li.addEventListener('click', function(){
+        searchInput.value = s;
+        searchTip.classList.remove('show');
+        toast('已为你筛选：' + s);
+        var target = document.getElementById('focus');
+        if(target) target.scrollIntoView({behavior:'smooth'});
+      });
+      searchTip.appendChild(li);
+    });
+    searchTip.classList.add('show');
+  }
+  searchInput.addEventListener('input', function(){ renderTip(searchInput.value.trim()); });
+  searchInput.addEventListener('focus', function(){ renderTip(searchInput.value.trim()); });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){
+      searchTip.classList.remove('show');
+      toast('已为你筛选：' + (searchInput.value.trim() || '全部求职内容'));
+      var target = document.getElementById('focus');
+      if(target) target.scrollIntoView({behavior:'smooth'});
+    }
+  });
+  document.addEventListener('click', function(e){
+    if(!e.target.closest('.search-box')) searchTip.classList.remove('show');
+  });
+
+  /* ---- 点赞 / 收藏 交互 ---- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var n = btn.querySelector('.n');
+      var v = parseInt(btn.getAttribute('data-likes'),10) || 0;
+      if(btn.classList.contains('liked')){
+        v = Math.max(0, v - 1);
+        btn.classList.remove('liked');
+        n.textContent = v;
+        toast('已取消点赞');
+      } else {
+        v = v + 1;
+        btn.classList.add('liked');
+        n.textContent = v;
+        toast('已点赞，感谢支持原创内容');
+      }
+      btn.setAttribute('data-likes', v);
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('saved');
+      toast(on ? '已收藏到我的求职清单' : '已取消收藏');
+    });
+  });
+
+  /* ---- 作者信息弹窗 ---- */
+  var authorModal = document.getElementById('authorModal');
+  var authorBody = document.getElementById('authorBody');
+  var authorTitle = document.getElementById('authorTitle');
+  var currentAuthor = '';
+  document.querySelectorAll('.author-card').forEach(function(card){
+    var btn = document.createElement('button');
+    btn.className = 'author-more';
+    btn.textContent = '查看主页';
+    btn.addEventListener('click', function(){
+      var name = card.querySelector('h3').childNodes[0].textContent.trim();
+      var field = card.querySelector('.field').textContent;
+      var desc = card.querySelector('p').textContent;
+      var nums = card.querySelector('.nums').textContent.replace(/\s+/g,' ').trim();
+      currentAuthor = name;
+      authorTitle.textContent = name + ' · 创作者主页';
+      authorBody.textContent = field + '｜' + nums + '。' + desc;
+      authorModal.classList.add('show');
+    });
+    card.querySelector('div').appendChild(btn);
+  });
+  document.getElementById('authorShare').addEventListener('click', function(){
+    copyLink('职向标创作者主页：' + currentAuthor);
+  });
+
+  /* ---- 弹窗开关 ---- */
+  function openModal(id){ document.getElementById(id).classList.add('show'); }
+  function closeModal(id){ document.getElementById(id).classList.remove('show'); }
+  document.querySelectorAll('[data-close]').forEach(function(btn){
+    btn.addEventListener('click', function(){ closeModal(btn.getAttribute('data-close')); });
+  });
+  document.querySelectorAll('.modal-mask').forEach(function(mask){
+    mask.addEventListener('click', function(e){
+      if(e.target === mask) mask.classList.remove('show');
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal-mask.show').forEach(function(m){ m.classList.remove('show'); });
+    }
+  });
+
+  var submitModal = document.getElementById('submitModal');
+  document.getElementById('submitBtn').addEventListener('click', function(){ openModal('submitModal'); });
+  document.getElementById('submitBtn2').addEventListener('click', function(){ openModal('submitModal'); });
+  document.getElementById('feedbackBtn').addEventListener('click', function(){ openModal('feedbackModal'); });
+
+  document.getElementById('submitConfirm').addEventListener('click', function(){
+    var name = document.getElementById('fName').value.trim();
+    var desc = document.getElementById('fDesc').value.trim();
+    if(!name || !desc){
+      toast('请填写昵称与内容简介');
+      return;
+    }
+    closeModal('submitModal');
+    document.getElementById('fName').value = '';
+    document.getElementById('fDesc').value = '';
+    toast('投稿已提交，编辑部将在 3 个工作日内联系你');
+  });
+  document.getElementById('fbConfirm').addEventListener('click', function(){
+    var txt = document.getElementById('fbText').value.trim();
+    if(!txt){
+      toast('请补充反馈内容');
+      return;
+    }
+    closeModal('feedbackModal');
+    document.getElementById('fbText').value = '';
+    toast('反馈已提交，感谢你帮助社区变得更好');
+  });
+
+  /* ---- 回到顶部 ---- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+                                                </html>
